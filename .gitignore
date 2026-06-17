@@ -1,0 +1,12 @@
+# Fichiers de compilation
+Debug/
+Release/
+*.o
+*.elf
+*.hex
+*.bin
+*.su
+*.d
+
+# Fichiers locaux de l'IDE
+.atpcontext
